@@ -1,7 +1,7 @@
 from datetime import timedelta, timezone
 
-BOT_TOKEN = "SIZNING_BOT_TOKENINGIZ_SHU_YERGA"
-ADMIN_IDS = [123456789]  # O'zingizning Telegram ID raqamingizni yozing
+BOT_TOKEN = "8510874992:AAEnm00AglpiMNMFdLD0jFYKwtHhFKOzP8o"
+ADMIN_IDS = [8480810553]  # O'zingizning Telegram ID raqamingizni yozing
 DB_NAME = "saroylar_jangi.db"
 UZB_TZ = timezone(timedelta(hours=5))
 WAR_HOURS = {1, 8, 13, 17, 21}
